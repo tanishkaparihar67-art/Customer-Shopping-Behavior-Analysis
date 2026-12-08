@@ -1,214 +1,250 @@
-# Customer Shopping Behavior Analysis
+<h1 align="center">🛍️ Customer Shopping Behavior Analysis</h1>
 
-## Project Overview
+<p align="center">
+  <strong>An end-to-end retail customer analytics project using Python, SQL, and Power BI.</strong>
+</p>
 
-This project analyzes a retail customer shopping behavior dataset containing **3,900 records and 18 original columns**. It examines customer demographics, product preferences, purchase amounts, discounts, shipping choices, review ratings, purchase history, and subscription status.
+<p align="center">
+  <strong>3,900 Records</strong> &nbsp;•&nbsp;
+  <strong>18 Original Columns</strong> &nbsp;•&nbsp;
+  <strong>10 SQL Business Questions</strong>
+</p>
 
-The purpose is to turn the available customer data into useful business insights that can support decisions about customer engagement, product positioning, discount policies, loyalty, and marketing strategy.
+<p align="center">
+  🐍 Python &nbsp; | &nbsp; 🐼 Pandas &nbsp; | &nbsp; 🧮 SQL / PostgreSQL &nbsp; | &nbsp; 📊 Power BI &nbsp; | &nbsp; 📓 Jupyter Notebook
+</p>
 
-The project follows an end-to-end analytics workflow using **Python, SQL, and Power BI**, supported by a written report and presentation.
+---
 
-## Business Problem
+## 📌 Project Overview
 
-A retail company wants to better understand its customers' shopping behavior to improve sales, customer satisfaction, and long-term loyalty. Management is interested in patterns across customer demographics, product categories, discounts, reviews, seasons, payment preferences, and repeat purchasing.
+Customer Shopping Behavior Analysis is a retail data analytics project that studies customer demographics, shopping preferences, purchase amounts, product ratings, discounts, shipping choices, previous purchases, and subscription status.
+
+The project follows an end-to-end analytics workflow: preparing the dataset with Python, answering business questions with SQL, and presenting key measures through a Power BI dashboard. The work is documented in a project report and presentation.
+
+The purpose is to understand patterns in the available customer data and identify areas where the business can investigate customer engagement, product positioning, discount policies, and customer loyalty.
+
+## 🎯 Business Problem
+
+A retail business wants to understand how customers shop and which factors are associated with their purchasing behaviour. The business needs information about customer groups, product categories, discounts, shipping preferences, reviews, and subscriptions to support better decisions.
 
 **Main business question:**
 
-> How can the company leverage consumer shopping data to identify trends, improve customer engagement, and optimize marketing and product strategies?
+> How can the company use customer shopping data to identify purchasing patterns, improve customer engagement, and make better product and marketing decisions?
 
-## Project Objectives
+## ✅ Project Objectives
 
-- Prepare and explore the customer shopping dataset using Python.
-- Handle missing review-rating values and standardize the dataset's column names.
-- Create additional analytical features, including age groups and purchase-frequency days.
-- Load the prepared data into a relational database for SQL analysis.
-- Answer business questions about revenue, discounts, product ratings, shipping, subscriptions, and customer segments.
-- Present key measures and comparisons in a Power BI dashboard.
-- Summarize the analysis and business recommendations in a report and presentation.
+- Explore and prepare the customer shopping dataset using Python.
+- Identify and handle missing review-rating values.
+- Standardize column names and create additional analytical fields.
+- Load the prepared data into a relational database.
+- Use SQL to answer 10 business questions.
+- Compare customer groups, product preferences, discounts, shipping types, and subscription status.
+- Present key measures and patterns through a Power BI dashboard.
+- Summarize findings and business recommendations in a report and presentation.
 
-## Project Workflow
+## 🧭 Project Workflow
 
-The workflow below shows the main stages followed in this project.
+The workflow image below is stored in the repository's `Assets/` folder. The image path matches the file name in the repository.
 
-![Customer Shopping Behavior Analysis Workflow](Assets/customer-shopping-behavior-workflow.png)
+<p align="center">
+  <img src="./Assets/Data%20Analytics%20Project%20Workflow.png" alt="Customer Shopping Behavior Analysis project workflow" width="95%">
+</p>
 
-1. **Business problem statement** — define the retail business question and analysis deliverables.
-2. **Data modelling and EDA in Python** — import, inspect, clean, and prepare the customer dataset.
-3. **Data analysis in SQL** — load the prepared data into a database and answer business questions.
-4. **Interactive dashboard in Power BI** — connect the data and present customer and sales measures visually.
-5. **Project report** — document the approach, analysis, findings, and recommendations.
-6. **Presentation** — communicate the project and its findings to stakeholders.
-7. **GitHub repository** — organize and maintain the project files in one repository.
+| Stage | Tool | Work completed |
+|---|---|---|
+| 1. Business problem | Project planning | Defined the business question and analysis objectives |
+| 2. Data preparation and EDA | Python, Pandas | Loaded, explored, cleaned, and transformed the dataset |
+| 3. Business analysis | SQL / PostgreSQL | Queried the prepared data to answer 10 business questions |
+| 4. Dashboard | Power BI | Presented customer, product, purchase, and subscription measures |
+| 5. Documentation | Project report | Recorded the methodology, findings, and recommendations |
+| 6. Presentation | PowerPoint | Prepared a presentation of the project and its results |
+| 7. Project organization | GitHub | Organized the dataset, analysis files, reports, results, and workflow image |
 
-## Repository Structure
+## 🗂️ Repository Structure
 
-The repository is organized into the following folders:
+The folder and file names below reflect the current repository structure.
 
 ```text
 Customer-Shopping-Behavior-Analysis/
 │
-├── Analysis/
-│   ├── Customer_Shopping_Behavior_Analysis.ipynb
-│   └── customer_behavior_sql_queries.sql
-│
 ├── Assets/
-│   └── customer-shopping-behavior-workflow.png
+│   └── Data Analytics Project Workflow.png
 │
 ├── Dataset/
 │   └── customer_shopping_behavior.csv
 │
 ├── Report/
-│   ├── Business Problem Document.pdf
+│   ├── Business Problem  Document.pdf
 │   ├── Customer Shopping Behavior Analysis.pdf
-│   └── Customer-Shopping-Behavior-Analysis.pptx
+│   ├── Customer_Shopping_Behavior_Analysis.ipynb
+│   ├── customer_behavior_dashboard.pbix
+│   └── customer_behavior_sql_queries.sql
 │
 ├── Result/
-│   └── customer_behavior_dashboard.pbix
+│   └── Customer-Shopping-Behavior-Analysis.pptx
 │
-├── LICENSE
 └── README.md
 ```
 
-## Dataset Description
+### 📁 Folder guide
 
-**Source file:** `Dataset/customer_shopping_behavior.csv`
+- **Assets/** – project workflow image used in this README.
+- **Dataset/** – original customer shopping behavior CSV file.
+- **Report/** – business problem document, analysis report, Python notebook, Power BI report, and SQL queries.
+- **Result/** – final PowerPoint presentation.
+
+## 📊 Dataset Description
+
+**Dataset file:** `Dataset/customer_shopping_behavior.csv`
+
+The original dataset contains **3,900 records and 18 columns**. It describes customer and purchase attributes such as age, gender, item purchased, category, purchase amount, location, review rating, subscription status, shipping type, discounts, previous purchases, payment method, and purchase frequency.
+
+### Dataset summary
 
 | Dataset detail | Value |
 |---|---:|
-| Records | 3,900 |
+| Total records | 3,900 |
 | Original columns | 18 |
-| Missing values | 37, all in `Review Rating` |
-| Duplicate rows | 0 |
-| Product categories | 4 |
+| Missing values | 37 |
+| Column containing missing values | `Review Rating` |
+| Distinct product categories | 4 |
 | Distinct purchased items | 25 |
 | Customer locations | 50 |
 
-### Main columns
+### Main dataset columns
 
-| Area | Fields |
+| Category | Columns |
 |---|---|
-| Customer details | `Customer ID`, `Age`, `Gender`, `Location` |
-| Product details | `Item Purchased`, `Category`, `Size`, `Color`, `Season` |
-| Purchase details | `Purchase Amount (USD)`, `Frequency of Purchases`, `Previous Purchases` |
+| Customer information | `Customer ID`, `Age`, `Gender`, `Location` |
+| Product information | `Item Purchased`, `Category`, `Size`, `Color`, `Season` |
+| Purchase information | `Purchase Amount (USD)`, `Frequency of Purchases`, `Previous Purchases` |
 | Customer experience | `Review Rating`, `Shipping Type` |
-| Promotions and loyalty | `Subscription Status`, `Discount Applied`, `Promo Code Used` |
-| Payment | `Payment Method` |
+| Promotions and subscriptions | `Discount Applied`, `Promo Code Used`, `Subscription Status` |
+| Payment information | `Payment Method` |
 
-The original dataset contains customer and purchase attributes. It does not contain a transaction date or an explicit online/offline sales-channel field.
+**Data scope:** The supplied dataset does not contain a transaction date or an explicit online/offline sales-channel field. Therefore, this project does not calculate time-based sales trends or compare online and offline channels.
 
-## Tools and Technologies
+## 🐍 Python: Data Preparation and EDA
 
-- **Python:** data loading, exploration, cleaning, feature engineering, and database loading.
-- **Pandas:** tabular data manipulation and analysis.
-- **Jupyter Notebook:** execution and documentation of the Python workflow.
-- **SQL / PostgreSQL:** structured querying and business analysis.
-- **SQLAlchemy:** database connection and DataFrame loading.
-- **Power BI:** interactive data visualization and dashboard reporting.
-- **PowerPoint:** project presentation.
+**Notebook:** `Report/Customer_Shopping_Behavior_Analysis.ipynb`
 
-The notebook also contains example connection sections for MySQL and Microsoft SQL Server. The supplied SQL query file uses PostgreSQL syntax, so its queries may need syntax changes before being run in another database system.
+Python and Pandas are used to load, inspect, prepare, and transform the dataset before SQL analysis.
 
-## Python: Data Preparation and Exploratory Analysis
+### Data preparation steps
 
-The notebook is located at `Analysis/Customer_Shopping_Behavior_Analysis.ipynb`.
-
-The documented preparation process includes:
-
-1. **Load the CSV:** read the dataset into a Pandas DataFrame.
-2. **Explore the data:** inspect sample rows, column data types, non-null counts, and descriptive statistics using `head()`, `info()`, and `describe()`.
-3. **Check missing values:** identify null values in each column. The source data has 37 missing values in `Review Rating`.
-4. **Impute review ratings:** fill missing review ratings using the median rating within the corresponding product category.
-5. **Standardize column names:** convert column names to lowercase snake_case and rename the purchase amount field to `purchase_amount`.
-6. **Create age groups:** use `pd.qcut()` to divide customer ages into four groups: `Young Adult`, `Adult`, `Middle-aged`, and `Senior`.
-7. **Create purchase-frequency days:** map the frequency labels to day values. Examples include Weekly = 7, Fortnightly = 14, Monthly = 30, Quarterly = 90, and Annually = 365.
-8. **Check redundant fields:** compare `discount_applied` and `promo_code_used`. The notebook checks whether the two columns match and drops `promo_code_used` when they are identical.
-9. **Load prepared data to a database:** use SQLAlchemy to write the prepared DataFrame to a table named `customer`.
+1. **Load the dataset** – read the CSV file into a Pandas DataFrame.
+2. **Explore the data** – use `head()`, `info()`, and `describe()` to inspect records, data types, missing values, and descriptive statistics.
+3. **Check missing values** – identify 37 missing values in `Review Rating`.
+4. **Handle missing ratings** – fill missing review ratings using the median rating within the corresponding product category.
+5. **Standardize column names** – convert column names to lowercase snake_case and rename the purchase amount field to `purchase_amount`.
+6. **Create age groups** – use `pd.qcut()` to group customer ages into four categories: Young Adult, Adult, Middle-aged, and Senior.
+7. **Convert purchase frequency** – map frequency labels to approximate day values for analysis.
+8. **Check related promotion fields** – compare `discount_applied` and `promo_code_used`; the notebook drops `promo_code_used` when the fields are identical.
+9. **Load the prepared data** – use SQLAlchemy to write the prepared DataFrame to a database table named `customer`.
 
 ### Engineered fields
 
-| Field | Purpose |
+| Field | Description |
 |---|---|
-| `age_group` | Groups customer ages into four quantile-based categories. |
-| `purchase_frequency_days` | Represents the purchase-frequency category as an approximate number of days. |
+| `age_group` | Quantile-based customer age group created using `pd.qcut()`. |
+| `purchase_frequency_days` | Numeric representation of the purchase-frequency label. |
 
-The frequency mapping is a numeric representation of the provided frequency labels; it is not a calculated transaction interval from dated purchase history.
+Examples of the frequency mapping include Weekly = 7 days, Fortnightly = 14 days, Monthly = 30 days, Every 3 Months = 90 days, and Annually = 365 days. These are mapped values, not intervals calculated from dated transactions.
 
-## SQL: Business Questions
+## 🧮 SQL: Business Questions
 
-The SQL file is located at `Analysis/customer_behavior_sql_queries.sql`. It contains queries for the following ten questions:
+**SQL file:** `Report/customer_behavior_sql_queries.sql`
 
-| No. | Business question | SQL concepts used |
+The SQL analysis contains 10 business questions. The queries use aggregations, filtering, subqueries, conditional logic, CTEs, and window functions.
+
+| No. | Business question | Main SQL concepts |
 |---:|---|---|
-| 1 | What is the total revenue generated by male vs. female customers? | `SUM()`, `GROUP BY` |
-| 2 | Which customers used a discount but still spent at least the average purchase amount? | Subquery, `AVG()`, `WHERE` |
+| 1 | What is the total revenue generated by male and female customers? | `SUM()`, `GROUP BY` |
+| 2 | Which customers used a discount and still spent at least the average purchase amount? | Subquery, `AVG()`, `WHERE` |
 | 3 | Which five products have the highest average review rating? | `AVG()`, `ROUND()`, `ORDER BY`, `LIMIT` |
 | 4 | How do average purchase amounts compare between Standard and Express shipping? | `AVG()`, `WHERE`, `GROUP BY` |
 | 5 | Do subscribers spend more? Compare customer count, average spend, and total revenue. | `COUNT()`, `AVG()`, `SUM()` |
 | 6 | Which five products have the highest percentage of purchases with discounts applied? | `CASE`, conditional aggregation |
-| 7 | How many customers fall into New, Returning, and Loyal segments based on previous purchases? | CTE, `CASE`, `GROUP BY` |
-| 8 | What are the three most purchased products within each category? | CTE, `ROW_NUMBER()`, window functions |
-| 9 | Are repeat buyers with more than five previous purchases also likely to subscribe? | Filtering, `GROUP BY`, `COUNT()` |
+| 7 | How many customers belong to New, Returning, and Loyal segments? | CTE, `CASE`, `GROUP BY` |
+| 8 | What are the three most purchased products within each category? | CTE, `ROW_NUMBER()`, window function |
+| 9 | Among customers with more than five previous purchases, how many are subscribers and non-subscribers? | `WHERE`, `GROUP BY`, `COUNT()` |
 | 10 | What is the revenue contribution of each age group? | `SUM()`, `GROUP BY`, `ORDER BY` |
 
-### Customer segmentation used in the SQL query
+### Customer segmentation logic
 
-The segmentation logic in the supplied SQL file is:
+The SQL query groups customers according to `previous_purchases`:
 
-- **New:** exactly 1 previous purchase.
-- **Returning:** between 2 and 10 previous purchases, inclusive.
-- **Loyal:** more than 10 previous purchases.
+| Segment | Rule |
+|---|---|
+| New | Exactly 1 previous purchase |
+| Returning | Between 2 and 10 previous purchases |
+| Loyal | More than 10 previous purchases |
 
-This is the project's query-defined classification and should be interpreted according to that rule.
+This is the segmentation rule used in the supplied SQL file.
 
-## Power BI Dashboard
+### SQL compatibility
 
-The Power BI report file is located at `Result/customer_behavior_dashboard.pbix`.
+The supplied SQL queries are written for PostgreSQL. For example, the product-rating query uses the PostgreSQL-style cast `review_rating::numeric`. Some syntax may need to be changed before running the queries in MySQL or SQL Server.
 
-The dashboard is designed to provide a visual overview of customer shopping behavior. The report includes KPI-style summary cards and comparisons involving customer subscription status, product category, age group, revenue, and sales-related measures. It also provides report filters for exploring customer and purchase groups.
+## 📈 Power BI Dashboard
 
-To inspect or interact with the dashboard, open the `.pbix` file in Power BI Desktop. The data model and visuals can be reviewed or refreshed there, subject to the local data-source configuration.
+**Dashboard file:** `Report/customer_behavior_dashboard.pbix`
 
-## Key Findings from the Dataset
+The Power BI report presents an overview of customer shopping behavior through KPI-style summary cards, charts, and report filters.
 
-The following figures are calculated from the supplied CSV using the original purchase amount field. They describe this dataset and should not be treated as forecasts or proof of causation.
+The report covers visual comparisons related to:
 
-### Overall dataset measures
+- Customer count and average purchase amount.
+- Average review rating.
+- Subscription status.
+- Revenue and sales measures by product category.
+- Revenue and sales measures by age group.
+- Customer groups and purchase characteristics through report filters.
+
+Open the PBIX file in **Power BI Desktop** to inspect the report, interact with the visuals, and review its data model. Data-source settings may need to be configured for the local environment.
+
+## 🔍 Key Findings
+
+The figures below are calculated from the supplied CSV using the original purchase amount field. They describe the records in this dataset and should not be interpreted as forecasts or proof of cause and effect.
+
+### Overall measures
 
 | Measure | Result |
 |---|---:|
-| Total purchase amount | $233,081 |
-| Average purchase amount | $59.76 |
-| Number of records | 3,900 |
-| Missing review ratings before cleaning | 37 |
+| Total purchase amount | **$233,081** |
+| Average purchase amount | **$59.76** |
+| Number of records | **3,900** |
+| Missing review ratings before preparation | **37** |
 
-### Revenue by gender
+### 1. Purchase amount by gender
 
 | Gender | Total purchase amount | Average purchase amount | Records |
 |---|---:|---:|---:|
 | Male | $157,890 | $59.54 | 2,652 |
 | Female | $75,191 | $60.25 | 1,248 |
 
-Male customers account for the larger total purchase amount because there are more male records in the dataset. Female customers have a slightly higher average purchase amount.
+Male customers account for the larger total purchase amount because the dataset contains more male records. Female customers have a slightly higher average purchase amount.
 
-### Subscription comparison
+### 2. Subscription comparison
 
 | Subscription status | Records | Average purchase amount | Total purchase amount |
 |---|---:|---:|---:|
 | Yes | 1,053 | $59.49 | $62,645 |
 | No | 2,847 | $59.87 | $170,436 |
 
-In this dataset, subscribers do not have a higher average purchase amount than non-subscribers. Non-subscribers contribute more total purchase amount and represent a larger share of the records.
+Subscribers do not have a higher average purchase amount in this dataset. Non-subscribers account for more total purchase amount and represent a larger number of records.
 
-### Shipping comparison
+### 3. Average purchase amount by shipping type
 
 | Shipping type | Average purchase amount |
 |---|---:|
 | Express | $60.48 |
 | Standard | $58.46 |
 
-Express-shipping records have a higher average purchase amount than Standard-shipping records in this dataset. This comparison alone does not establish that shipping type causes higher spending.
+Express-shipping records have a higher average purchase amount than Standard-shipping records. This comparison does not establish that the shipping method causes higher spending.
 
-### Highest average product ratings
+### 4. Highest average product ratings
 
 | Product | Average review rating |
 |---|---:|
@@ -218,63 +254,68 @@ Express-shipping records have a higher average purchase amount than Standard-shi
 | Hat | 3.80 |
 | Skirt | 3.79 |
 
-These averages are calculated from the available ratings in the original CSV. The Python notebook subsequently fills missing ratings using category-level medians for the prepared dataset.
+These averages are calculated from the available ratings in the original CSV. The Python preparation process fills missing review ratings using category-level medians.
 
-### Customer segments
+### 5. Customer segments
 
-Applying the SQL segmentation rules to the source data gives:
+Applying the segmentation rules used in the SQL analysis gives the following counts:
 
-| Segment | Records |
+| Customer segment | Records |
 |---|---:|
 | New | 83 |
 | Returning | 701 |
 | Loyal | 3,116 |
 
-## Business Recommendations
+## 💡 Business Recommendations
 
-Based on the analysis objectives and the patterns in the dataset, the project report identifies the following areas for business attention:
+Based on the questions and patterns examined in the project, the following areas can be considered for further business analysis:
 
-1. **Subscription engagement:** review the current subscription proposition and investigate why subscribers do not show higher average purchase amounts in this dataset.
-2. **Customer loyalty:** consider suitable rewards and retention initiatives for repeat customers.
-3. **Discount policy:** assess which products receive discounts most frequently and review whether promotions are aligned with business goals.
-4. **Product positioning:** use product ratings and purchase frequency together when deciding which products to feature.
-5. **Targeted marketing:** compare customer groups by age, gender, category, and purchase behavior before designing campaigns.
+1. **Subscription engagement:** Review the subscription benefits and investigate why subscribers do not have a higher average purchase amount in this dataset.
+2. **Customer loyalty:** Study repeat customers and consider suitable loyalty or retention initiatives.
+3. **Discount policy:** Compare discount usage across products and investigate whether promotions support the intended business objectives.
+4. **Product positioning:** Consider product ratings and purchase frequency together when selecting products for promotion.
+5. **Customer-focused marketing:** Compare customer groups by age, gender, product category, and purchase behaviour before planning targeted campaigns.
 
-These are recommendations for further business investigation. The dataset does not include profit margins, campaign costs, or customer-level longitudinal dates, so it cannot by itself establish promotion profitability or changes in customer behavior over time.
+These recommendations require further business validation. The dataset does not include profit margins, campaign costs, or dated customer transaction histories, so it cannot independently establish campaign profitability or changes in customer behaviour over time.
 
-## How to Run the Project
+## ⚙️ How to Run the Project
 
-### 1. Set up Python
+### 1. Clone or download the repository
 
-Install Python and Jupyter Notebook, then install the main libraries used by the notebook:
+```bash
+git clone https://github.com/tanishkaparihar67-art/Customer-Shopping-Behavior-Analysis.git
+cd Customer-Shopping-Behavior-Analysis
+```
+
+### 2. Install Python libraries
+
+Install Python and Jupyter Notebook, then install the libraries used in the notebook:
 
 ```bash
 pip install pandas sqlalchemy psycopg2-binary jupyter
 ```
 
-For the optional MySQL example, install:
+For the optional MySQL connection example:
 
 ```bash
 pip install pymysql
 ```
 
-For the optional Microsoft SQL Server example, install:
+For the optional Microsoft SQL Server connection example:
 
 ```bash
 pip install pyodbc
 ```
 
-The Microsoft SQL Server example also requires a compatible Microsoft ODBC Driver installed on the computer.
+A compatible Microsoft ODBC Driver is also required when using SQL Server through ODBC.
 
-### 2. Run the notebook
+### 3. Open and run the Python notebook
 
-From the repository root, start Jupyter:
+The notebook is located at `Report/Customer_Shopping_Behavior_Analysis.ipynb`.
 
-```bash
-jupyter notebook
-```
+The original notebook reads `customer_shopping_behavior.csv` by filename. Update the CSV path according to the notebook kernel's working directory.
 
-Open `Analysis/Customer_Shopping_Behavior_Analysis.ipynb`. Ensure the CSV path in the first notebook cell points to `Dataset/customer_shopping_behavior.csv`. If running from the repository root, update the read path to:
+If the notebook kernel is running from the repository root, use:
 
 ```python
 import pandas as pd
@@ -282,49 +323,68 @@ import pandas as pd
 df = pd.read_csv("Dataset/customer_shopping_behavior.csv")
 ```
 
-Run the notebook cells in order to inspect, prepare, and load the data.
+If the notebook kernel is running from inside the `Report/` folder, use:
 
-### 3. Configure the database connection
+```python
+import pandas as pd
 
-Create a database named `customer_behavior` in PostgreSQL (or configure the optional MySQL or SQL Server example). Update the connection settings for your own local environment. Do not commit real passwords, tokens, or other credentials to the repository. Prefer environment variables or a local configuration file that is excluded from version control.
+df = pd.read_csv("../Dataset/customer_shopping_behavior.csv")
+```
 
-The notebook writes the prepared DataFrame to a table named `customer` using `if_exists="replace"`, which replaces an existing table of that name when the cell is run.
+Run the notebook cells in order to inspect and prepare the data.
 
-### 4. Run the SQL analysis
+### 4. Configure the database
 
-Open `Analysis/customer_behavior_sql_queries.sql` in your SQL client and execute the queries against the `customer` table. The supplied query syntax is PostgreSQL-oriented. In particular, the `::numeric` cast and `LIMIT` clause may need adjustment for other database systems.
+Configure a local database connection using the connection example in the notebook. The notebook includes connection examples for PostgreSQL, MySQL, and Microsoft SQL Server.
 
-### 5. Open the Power BI report
+Update the database name, username, password, host, and port for your own environment. Do not commit actual passwords, access tokens, or other credentials to the repository. Use environment variables or a local configuration file excluded from version control.
 
-Open `Result/customer_behavior_dashboard.pbix` in Power BI Desktop. If the report does not connect automatically, update its data-source settings to match the database or data location configured on your computer, then refresh the report.
+The notebook writes the prepared DataFrame to a table named `customer`. Its `if_exists="replace"` setting replaces an existing table with the same name when that loading cell is run.
 
-### 6. Review the documentation and presentation
+### 5. Run the SQL queries
 
-- Read the business problem and analysis report in `Report/`.
-- Open the PowerPoint presentation in `Report/` to review the project summary and findings.
+Open `Report/customer_behavior_sql_queries.sql` in a PostgreSQL client after the `customer` table has been created. Run the queries to reproduce the business analysis.
 
-## Project Limitations and Considerations
+### 6. Open the Power BI dashboard
 
-- The dataset contains 3,900 records and 18 original fields; it does not include transaction dates or an explicit online/offline channel field.
-- The business problem mentions online and offline channels, but the supplied dataset does not provide a channel column for that comparison.
-- The dataset has no duplicate rows according to a full-row duplicate check. The notebook does not include a separate duplicate-removal step.
-- The notebook handles missing review ratings, but additional validation of outliers, category spelling, and invalid values is not documented as a separate cleaning stage.
-- The age groups are created using quantile-based binning. Exact age boundaries may depend on the dataset values.
-- Purchase-frequency labels are mapped to approximate day values; they are not derived from dated customer transactions.
-- Purchase amount is used as a revenue-like measure in this analysis. Costs, discounts' financial impact, and profit margins are not available.
-- SQL syntax is PostgreSQL-oriented, while the notebook includes connection examples for multiple database systems.
-- Database connection credentials in the notebook are examples and must be replaced with secure local configuration before execution.
+Open `Report/customer_behavior_dashboard.pbix` using Power BI Desktop. Configure the data source if necessary and refresh the report using your local database or data connection.
 
-## Project Deliverables
+### 7. Review the report and presentation
 
-| Folder | Deliverable |
+- Business problem: `Report/Business Problem  Document.pdf`
+- Analysis report: `Report/Customer Shopping Behavior Analysis.pdf`
+- Presentation: `Result/Customer-Shopping-Behavior-Analysis.pptx`
+
+## ⚠️ Project Limitations
+
+- The dataset contains 3,900 records and 18 original columns but has no transaction date.
+- There is no explicit online/offline sales-channel field, so channel-based comparisons are not available.
+- The original dataset contains 37 missing values in `Review Rating`; the notebook fills them using category-level median ratings.
+- A full-row duplicate check reports no duplicate records. The notebook does not contain a separate duplicate-removal stage.
+- The documented cleaning process does not include a separate detailed validation of all possible outliers or invalid category values.
+- Age groups are created with quantile-based binning, so the resulting age boundaries depend on the dataset.
+- Purchase-frequency days are mapped from frequency labels; they are not calculated from dated transactions.
+- Purchase amount is used as a revenue-like measure. Product costs, operating costs, and profit margins are not supplied.
+- The SQL query file uses PostgreSQL-oriented syntax.
+- The Power BI report may require local data-source configuration before it can be refreshed.
+- Database credentials must be configured securely for each user's environment.
+
+## 📦 Project Deliverables
+
+| Deliverable | Repository path |
 |---|---|
-| `Analysis/` | Python notebook and SQL business queries |
-| `Assets/` | Project workflow image |
-| `Dataset/` | Customer shopping behavior CSV |
-| `Report/` | Business problem document, analysis report, and presentation |
-| `Result/` | Power BI dashboard file |
+| Workflow image | `Assets/Data Analytics Project Workflow.png` |
+| Original dataset | `Dataset/customer_shopping_behavior.csv` |
+| Business problem document | `Report/Business Problem  Document.pdf` |
+| Analysis report | `Report/Customer Shopping Behavior Analysis.pdf` |
+| Python notebook | `Report/Customer_Shopping_Behavior_Analysis.ipynb` |
+| SQL queries | `Report/customer_behavior_sql_queries.sql` |
+| Power BI dashboard | `Report/customer_behavior_dashboard.pbix` |
+| Project presentation | `Result/Customer-Shopping-Behavior-Analysis.pptx` |
 
-## License
+---
 
-This project includes an MIT License. Refer to the `LICENSE` file in the repository for the full license text.
+<p align="center">
+  <strong>🛍️ Customer Shopping Behavior Analysis</strong><br>
+  <sub>Python · SQL · Power BI · Customer Insights</sub>
+</p>
